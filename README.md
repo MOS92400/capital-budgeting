@@ -1,5 +1,8 @@
 # Capital budgeting
 
+[![tests](https://github.com/MOS92400/capital-budgeting/actions/workflows/tests.yml/badge.svg)](https://github.com/MOS92400/capital-budgeting/actions/workflows/tests.yml)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 A company has 250,000 and one idea. Should it spend the money? This is the question
 corporate finance answers, and this project does the arithmetic behind the answer.
 
@@ -39,4 +42,14 @@ has no IRR at all.
 Straight-line depreciation, one tax rate, the same cash flow every year. Real projects
 have none of that. This is a teaching model, not advice about your money.
 
-MIT license.
+## About this project
+
+Part of a set of open projects covering one university subject each, listed at
+[subjects explained](https://github.com/MOS92400/subjects-explained). Field: Corporate finance.
+Written in plain Python with no dependencies, so it runs anywhere Python runs.
+
+**Keywords:** corporate finance, capital budgeting, NPV, IRR, payback period, discounted cash flow, sensitivity analysis, break-even, finance coursework, python, no dependencies.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
